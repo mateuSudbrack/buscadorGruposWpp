@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+*.log
+results.csv
+results_history.csv
+results_ai.csv
+facebook_cookies.txt
+facebook_state.json
+data/jobs/
+data/supervisor/
